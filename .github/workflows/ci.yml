@@ -1,0 +1,20 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - run: uv python install 3.11
+      - run: uv sync
+      - name: Lint
+        run: uv run ruff check src tests eval && uv run ruff format --check src tests eval
+      - name: Unit and graph tests (scripted LLM, no network)
+        run: uv run pytest -q
+      - name: Retrieval regression (offline embedder)
+        run: EMBEDDING_PROVIDER=hash uv run python eval/run_eval.py retrieval

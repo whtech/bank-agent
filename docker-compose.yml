@@ -1,0 +1,24 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    ports: ["6333:6333"]
+    volumes: ["qdrant-data:/qdrant/storage"]
+
+  core:
+    build: .
+    command: python -m bank_agent.core_banking.serve
+    environment: [CORE_API_KEY=local-core-key]
+    ports: ["8100:8100"]
+
+  api:
+    build: .
+    command: uvicorn bank_agent.api:app --host 0.0.0.0 --port 8000
+    env_file: .env
+    environment:
+      - QDRANT_URL=http://qdrant:6333
+      - CORE_BASE_URL=http://core:8100
+    ports: ["8000:8000"]
+    depends_on: [qdrant, core]
+
+volumes:
+  qdrant-data:

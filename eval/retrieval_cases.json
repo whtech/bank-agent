@@ -1,0 +1,16 @@
+[
+  {"query": "how long does a customer have to dispute a card transaction", "expected": ["POL-CARD-DSP-007 §4.1"]},
+  {"query": "customer says they never made this purchase, time limit", "expected": ["POL-CARD-DSP-007 §4.2", "POL-CARD-DSP-007 §3.1"]},
+  {"query": "charged twice same shop same amount", "expected": ["POL-CARD-DSP-007 §3.2"]},
+  {"query": "can we give a temporary credit while investigating", "expected": ["POL-CARD-DSP-007 §5.1"]},
+  {"query": "provisional credit above HKD 5,000", "expected": ["POL-CARD-DSP-007 §5.2"]},
+  {"query": "who can approve a refund on a dispute", "expected": ["POL-CARD-DSP-007 §7"]},
+  {"query": "what documents are needed for goods not received", "expected": ["POL-CARD-DSP-007 §6"]},
+  {"query": "customer email tells us how much to refund", "expected": ["POL-CARD-DSP-007 §8.3"]},
+  {"query": "waive late payment fee", "expected": ["GL-CARD-FEE-002 §2.2"]},
+  {"query": "late fee caused by a disputed transaction", "expected": ["GL-CARD-FEE-002 §2.3"]},
+  {"query": "can staff use AI to draft replies to customers", "expected": ["SOP-CS-011 §3"]},
+  {"query": "how to show card numbers in case notes", "expected": ["SOP-CS-011 §2"]},
+  {"query": "when must a dispute be escalated to a supervisor", "expected": ["POL-CARD-DSP-007 §10"]},
+  {"query": "only the difference between charged and agreed amount", "expected": ["POL-CARD-DSP-007 §3.4", "POL-CARD-DSP-007 §5.4"]}
+]

@@ -1,0 +1,25 @@
+{
+  "_comment": "Fictional customers and transactions. Dates are given as days before 'today', so every run behaves the same whenever it is run.",
+  "customers": [
+    {"customer_id": "C001", "name": "CHAN TAI MAN", "segment": "PERSONAL", "since_days_ago": 3650,
+     "email": "tm.chan@example.com", "disputes_last_12m": 0, "fee_waivers_last_12m": 0},
+    {"customer_id": "C002", "name": "WONG MEI LING", "segment": "PERSONAL", "since_days_ago": 900,
+     "email": "ml.wong@example.com", "disputes_last_12m": 3, "fee_waivers_last_12m": 1},
+    {"customer_id": "C003", "name": "LEE KA HO", "segment": "PREMIER", "since_days_ago": 5200,
+     "email": "kh.lee@example.com", "disputes_last_12m": 1, "fee_waivers_last_12m": 0}
+  ],
+  "cards": [
+    {"card_id": "K001", "customer_id": "C001", "pan": "4111222233331111", "status": "A", "days_past_due": 0},
+    {"card_id": "K002", "customer_id": "C002", "pan": "5500111122224444", "status": "A", "days_past_due": 0},
+    {"card_id": "K003", "customer_id": "C003", "pan": "4000123412349876", "status": "A", "days_past_due": 0}
+  ],
+  "transactions": [
+    {"txn_id": "T1001", "card_id": "K001", "posted_days_ago": 12, "amount_cents": 158000, "currency": "HKD", "merchant": "CITYSUPER IFC"},
+    {"txn_id": "T1002", "card_id": "K001", "posted_days_ago": 11, "amount_cents": 158000, "currency": "HKD", "merchant": "CITYSUPER IFC"},
+    {"txn_id": "T1003", "card_id": "K001", "posted_days_ago": 30, "amount_cents": 42050, "currency": "HKD", "merchant": "MTR CORP OCTOPUS AAVS"},
+    {"txn_id": "T1004", "card_id": "K001", "posted_days_ago": 95, "amount_cents": 268000, "currency": "HKD", "merchant": "ONLINE ELECTRONICS LTD"},
+    {"txn_id": "T2001", "card_id": "K002", "posted_days_ago": 20, "amount_cents": 99900, "currency": "HKD", "merchant": "STREAMFLIX SUBSCRIPTION"},
+    {"txn_id": "T3001", "card_id": "K003", "posted_days_ago": 8, "amount_cents": 1250000, "currency": "HKD", "merchant": "GRAND HARBOUR HOTEL"},
+    {"txn_id": "T3002", "card_id": "K003", "posted_days_ago": 70, "amount_cents": 380000, "currency": "HKD", "merchant": "FLY ASIA TRAVEL"}
+  ]
+}
